@@ -19,6 +19,10 @@ Após isso, o Gradle fará a atualização e configuração das bibliotecas nece
 
 ## Executando experimentos
 
-A classe principal para execução de experimentos é `DSPSPExperimentApp`. Para rodar um experimento pela IDE, é necessário configurar os parâmetros de execução no menu "Run > Edit Configurations..."
+A classe principal para execução de experimentos é `DSPSPExperimentApp`. Para rodar um experimento pela IDE, é necessário configurar os parâmetros de execução no menu "Run > Edit Configurations...". No campo "Program arguments" informe o parâmetro de linha de comando que configura o caminho do arquivo JSON de configuração do spsp-jmetal que será usado no experimento. Por exemplo:
+
+    -s project-conf/settings-complete.json
+
+onde `-s` é a opção de linha de comando que indica o arquivo de configuração (**s**ettings)
 
 
