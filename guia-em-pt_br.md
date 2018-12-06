@@ -19,6 +19,6 @@ Após isso, o Gradle fará a atualização e configuração das bibliotecas nece
 
 ## Executando experimentos
 
-A classe principal para execução de experimentos é `DSPSPExperimentApp`.
+A classe principal para execução de experimentos é `DSPSPExperimentApp`. Para rodar um experimento pela IDE, é necessário configurar os parâmetros de execução no menu "Run > Edit Configurations..."
 
 
