@@ -10,7 +10,7 @@ Instruções de uso em português brasileiro.
 
 O spsp-jmetal foi originalmente desenvolvido usando o [IntelliJ IDEA](https://www.jetbrains.com/idea/), mas pode ser facilmente configurado para desenvolvimento com outras IDEs. As instruções nesta página referem-se ao IntelliJ IDEA versão 2016.3.7.
 
-1. Após baixar o código do repositório, abra o IntelliJ e selecione "Import Project" na tela inicial
+1. Após baixar o código do repositório, abra o IntelliJ e selecione "Import Project" na tela inicial 
 1. Selecione a pasta onde está o código
 1. Na tela seguinte, selecione "Import project from external model" e escolha o modelo de projeto Gradle
 1. Em seguida, marque a opção "Use gradle wrapper task configuration"
